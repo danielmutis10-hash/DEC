@@ -1,0 +1,17 @@
+[
+  { "nombre": "Abrigo mujer 2", "precio": 39.99, "imagen": "static/img/products/eugoods_57_489429_3x4.avif" },
+  { "nombre": "Nike Air Force 1 Low By You", "precio": 149.99, "imagen": "static/img/products/Airforce.png" },
+  { "nombre": "Cazadora Capucha Efecto Pelo", "precio": 39.99, "imagen": "static/img/products/cazadora_capucha.png" },
+  { "nombre": "Pantalón Barrel Pinzas Cinturón", "precio": 39.99, "imagen": "static/img/products/pantalon_barrel.jpg" },
+  { "nombre": "Jersey Cuello Redondo Boxy", "precio": 25.99, "imagen": "static/img/products/jersey_boxy.jpg" },
+  { "nombre": "Sudadera Capucha Básica", "precio": 35.99, "imagen": "static/img/products/sudadera_capucha.jpg" },
+  { "nombre": "Abrigo Largo Paño", "precio": 59.99 },
+  { "nombre": "Nike Air Force 1 '07", "precio": 119.99 },
+  { "nombre": "Cazadora Acolchada Capucha", "precio": 45.99 },
+  { "nombre": "Pantalón Barrel Denim","precio": 35.99 },
+  { "nombre": "Jersey Punto Oversize", "precio": 29.99 },
+  { "nombre": "Sudadera Capucha Oversize", "precio": 39.99 },
+  { "nombre": "Abrigo Cruzado Botones", "precio": 65.99 },
+  { "nombre": "Cazadora Borrego Cremallera", "precio": 49.99 },
+  { "nombre": "Jersey Cuello Alto Boxy", "precio": 27.99 }
+]
